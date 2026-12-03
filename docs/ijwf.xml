@@ -5,7 +5,7 @@
     <link>https://connectsci.au/wf</link>
     <description>Feed generated from Crossref metadata for the International Journal of Wildland Fire.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:33:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:45:18 +0000</lastBuildDate>
     <item>
       <title>NIMBY? YIMBY? Proximity to public land and acceptability of fuels treatments on the Kenai Peninsula, Alaska</title>
       <link>https://doi.org/10.1071/wf25191</link>
@@ -397,13 +397,6 @@
       <guid isPermaLink="false">doi:10.1071/wf25157</guid>
       <pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
       <description>&lt;strong&gt;Authors:&lt;/strong&gt; James S. Gould, Andrew L. Sullivan&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25157'&gt;10.1071/wf25157&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>An interpretable remote sensing–machine learning framework for wildfire soil burn severity prediction in the northwestern United States</title>
-      <link>https://doi.org/10.1071/wf25295</link>
-      <guid isPermaLink="false">doi:10.1071/wf25295</guid>
-      <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Subhankar Das, Mariana Dobre, Roger Lew, Sarah A. Lewis, Erin S. Brooks, Peter R. Robichaud, Anurag Srivastava, Mary Ellen Miller, Alex M. Watanabe, Marta Basso&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25295'&gt;10.1071/wf25295&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
