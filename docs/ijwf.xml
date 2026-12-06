@@ -5,7 +5,7 @@
     <link>https://connectsci.au/wf</link>
     <description>Feed generated from Crossref metadata for the International Journal of Wildland Fire.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:16:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:24:05 +0000</lastBuildDate>
     <item>
       <title>Initial changes and long-term post-fire development of soil nematode communities in hemiboreal forests</title>
       <link>https://doi.org/10.1071/wf25271</link>
@@ -383,20 +383,6 @@
       <guid isPermaLink="false">doi:10.1071/wf25190_co</guid>
       <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
       <description>&lt;strong&gt;Authors:&lt;/strong&gt; Daotong Geng, Jibin Ning, Baozhong Li, Lixuan Wang, Canfeng Xu, Liqing Si, Wenbin Cui, Guang Yang&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25190_co'&gt;10.1071/wf25190_co&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>House loss patterns in the Australian 2019–20 fire disaster confirm the reliability of official risk mapping</title>
-      <link>https://doi.org/10.1071/wf25197</link>
-      <guid isPermaLink="false">doi:10.1071/wf25197</guid>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Owen F. Price, David M. J. S. Bowman&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25197'&gt;10.1071/wf25197&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Assessment of fire spread predictions from the Wildfire Intelligence and Simulation Engine (W.I.S.E.) using a large set of satellite-derived wildfire perimeters</title>
-      <link>https://doi.org/10.1071/wf26072</link>
-      <guid isPermaLink="false">doi:10.1071/wf26072</guid>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; L. Bennett, P. Jain, B. Moore, J. Boisvert&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf26072'&gt;10.1071/wf26072&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
