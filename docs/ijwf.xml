@@ -5,7 +5,21 @@
     <link>https://connectsci.au/wf</link>
     <description>Feed generated from Crossref metadata for the International Journal of Wildland Fire.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:53:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:36:58 +0000</lastBuildDate>
+    <item>
+      <title>No kidding: operational evaluation of goat grazing for bushfire fuel management</title>
+      <link>https://doi.org/10.1071/wf26179</link>
+      <guid isPermaLink="false">doi:10.1071/wf26179</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Victoria A. Reynolds, Em Window, Trent D. Penman&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf26179'&gt;10.1071/wf26179&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Estimating surface dead fuel loads in subtropical forests using multi-source remote sensing and machine learning</title>
+      <link>https://doi.org/10.1071/wf26013</link>
+      <guid isPermaLink="false">doi:10.1071/wf26013</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Sha Gao, Zhiwei Wu, Qian(Chayn) Sun&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf26013'&gt;10.1071/wf26013&lt;/a&gt;</description>
+    </item>
     <item>
       <title>A decade of change: fire regime shifts following the implementation of savanna fire management emissions reduction projects across northern Australia</title>
       <link>https://doi.org/10.1071/wf26030</link>
@@ -373,30 +387,6 @@
       <guid isPermaLink="false">doi:10.1071/wf25319</guid>
       <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
       <description>&lt;strong&gt;Authors:&lt;/strong&gt; Chenxin Li, Siquan Yang, Qichao Yao, Lamei Shi, Huiqian Yu, Di Wang&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25319'&gt;10.1071/wf25319&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Numerical simulation of plume-dominated shrubland-fire spread: a parametric study</title>
-      <link>https://doi.org/10.1071/wf25294</link>
-      <guid isPermaLink="false">doi:10.1071/wf25294</guid>
-      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Abdel-Razzak Tayba, Charbel Farhat, Charbel Karam, Gilbert Accary&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25294'&gt;10.1071/wf25294&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Association of herbaceous fractional cover and wildfire ignition in Mediterranean-type ecosystems</title>
-      <link>https://doi.org/10.1071/wf26085</link>
-      <guid isPermaLink="false">doi:10.1071/wf26085</guid>
-      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Krista R. Lee West, Douglas A. Stow, John F. O&amp;#x27;Leary, Dar A. Roberts, Alexandra D. Syphard, Megan K. Jennings, Leila M. V. Carvalho&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf26085'&gt;10.1071/wf26085&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>&lt;i&gt;Corrigendum to&lt;/i&gt;
-                    : Empirical modelling of surface fire rate of spread in
-                    &lt;i&gt;Pinus koraiensis&lt;/i&gt;
-                    plantations – a laboratory simulation study</title>
-      <link>https://doi.org/10.1071/wf25190_co</link>
-      <guid isPermaLink="false">doi:10.1071/wf25190_co</guid>
-      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Daotong Geng, Jibin Ning, Baozhong Li, Lixuan Wang, Canfeng Xu, Liqing Si, Wenbin Cui, Guang Yang&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25190_co'&gt;10.1071/wf25190_co&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
