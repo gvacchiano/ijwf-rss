@@ -5,7 +5,14 @@
     <link>https://connectsci.au/wf</link>
     <description>Feed generated from Crossref metadata for the International Journal of Wildland Fire.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:29:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:26:35 +0000</lastBuildDate>
+    <item>
+      <title>EMBRS: a closed-loop wildfire simulation tool for evaluating feedback-enabled management strategies</title>
+      <link>https://doi.org/10.1071/wf25288</link>
+      <guid isPermaLink="false">doi:10.1071/wf25288</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Rui de Gouvea Pinto, Jonathan Rogers&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25288'&gt;10.1071/wf25288&lt;/a&gt;</description>
+    </item>
     <item>
       <title>A dynamic, satellite-driven model of litter mass in Australian forests</title>
       <link>https://doi.org/10.1071/wf26250</link>
