@@ -5,7 +5,7 @@
     <link>https://connectsci.au/wf</link>
     <description>Feed generated from Crossref metadata for the International Journal of Wildland Fire.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:49:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:15:31 +0000</lastBuildDate>
     <item>
       <title>EMBRS: a closed-loop wildfire simulation tool for evaluating feedback-enabled management strategies</title>
       <link>https://doi.org/10.1071/wf25288</link>
@@ -373,13 +373,6 @@
       <guid isPermaLink="false">doi:10.1071/wf25180</guid>
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
       <description>&lt;strong&gt;Authors:&lt;/strong&gt; Kristy Butler, Elena Tartaglia, Jason Rennie, Stephen Deutsch, Nicholas McCarthy&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25180'&gt;10.1071/wf25180&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Integrating public land fire data and satellite imagery improves fire frequency estimates across the landscape</title>
-      <link>https://doi.org/10.1071/wf25076</link>
-      <guid isPermaLink="false">doi:10.1071/wf25076</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <description>&lt;strong&gt;Authors:&lt;/strong&gt; Felicity E. Charles, April E. Reside, Patrick T. Moss, Annabel L. Smith&lt;br/&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href='https://doi.org/10.1071/wf25076'&gt;10.1071/wf25076&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
